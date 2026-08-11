@@ -1,4 +1,4 @@
-# ITBA MERN Stack — 2026
+# ITBA MERN Stack — 2025
 
 Trabajos practicos del curso de **desarrollo web full-stack MERN** (MongoDB, Express, React, Node.js) del Instituto Tecnologico de Buenos Aires (ITBA).
 
