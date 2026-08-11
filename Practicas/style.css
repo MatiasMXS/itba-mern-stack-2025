@@ -1,0 +1,45 @@
+.titulo-principal {
+  color: #2c3e50; /* Un azul oscuro */
+  font-family: 'Helvetica', Arial, sans-serif;
+  font-size: 3rem; /* 3 veces el tamaño de fuente base */
+  font-weight: bold;
+  text-align: center;
+}
+ 
+.enlace-sin-subrayado {
+  text-decoration: none;
+  color: #e74c3c; /* Un rojo anaranjado */
+}
+
+.tarjeta-producto {
+  width: 300px;
+  padding: 20px; /* 20px de espacio en todos los lados, por dentro */
+  border: 1px solid #ddd; /* Un borde gris claro */
+  margin: 15px; /* 15px de espacio separándolo de otros elementos */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- Estilos base (para móvil y todas las pantallas) --- */
+.contenedor {
+  display: flex;
+  flex-direction: column; /* Por defecto, apila los elementos verticalmente */
+  gap: 10px;
+}
+ 
+.caja {
+  background-color: #3498db;
+  padding: 20px;
+  color: white;
+}
+ 
+/* --- Media Query para pantallas más grandes (el breakpoint es 768px) --- */
+@media (min-width: 768px) {
+  .contenedor {
+    flex-direction: row; /* Cuando la pantalla mida 768px o más, las cajas se ponen en fila */
+  }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incripcion</title>
+</head>
+<body>
+    <form action="/registrar" method="post">
+        <label for="nombre">Nombre Completo:</label>
+        <input type="text" id="nombre" name="nombre" required><br>
+
+        <label for="email">Correo Electrónico:</label>
+        <input type="email" id="nombre" name="email" required><br>
+
+        <label for="contraseña">Crear Contraseña:</label>
+        <input type="password" id="contraseña" name="contraseña" required><br>
+
+        <label for="taller">Taller:</label>
+        <select name="taller" id="taller">
+            <option value="dibujo">Programacion en C</option>
+            <option value="coro">Finansas</option>
+            <option value="Programacion">Photoshop</option>
+            <option value="folklore">Dibujo Grafico</option>
+        </select><br>
+
+        <label for="asistencia">Tipo de Asistencia:</label>
+        <input type="radio" value="presencial" name="asistencia" id="asistencia">
+        <input type="radio" value="Virtual" name="asistencia" id="asistencia"><br>
+
+        <label for="condiciones">Acepto los términos y condiciones</label>
+        <input type="checkbox" name="condiciones" id="condiciones"> <br>
+
+        <label for="comentario">Comentarios adicionales:</label><br>
+        <textarea name="comentario" id="comentario" rows="5" cols="30"></textarea> <br>
+
+        <button type="submit">Inscribirme</button>.
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Dependencias de Node
+node_modules/
+
+# Archivos generados
+*.log
+*.zip
+
+# Repos internos ya publicados o de companeros
+Ejercicio/
+Ejercicio_spring5_RRD/
+Ejercicio_Sprint5/
+Ejercicio_Sprint5_Actividad_Par/
+TP_final/
+Kit de imágenes/
+Kit de imágenes.zip
